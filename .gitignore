@@ -1,0 +1,15 @@
+# Verilator generated files
+obj_dir/
+*.vcd
+*.fst
+*.log
+
+# GTKWave
+*.gtkw
+
+# Temporary files
+*.tmp
+*~
+
+# Editor files
+.vscode/
